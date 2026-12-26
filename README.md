@@ -1,4 +1,4 @@
-# Mohammed Aashiq U | Payments Portfolio
+# Mohammed Aashiq | Payments Portfolio
 
 Personal portfolio for payments operations roles. It shows my career path, projects, how I audit, coach and escalate tickets, and the KPIs I manage.
 
