@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohammed Aashiq U | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of a payments operations team lead in Bangalore. Sections cover projects shown as tickets, a career path, a small ticket-review exercise, how he audits, coaches and escalates, the KPIs he manages, skills and awards. Also known as a resume website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f4f5f8;--surface:#fff;--ink:#1f2742;--muted:#555e78;--rule:#e1e4ec;--accent:#6d2fd6;--on-accent:#fff;--ok:#1d6b43;--warn:#a4500b;--chip:#f0e9f8}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "DM Sans",system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+h1,h2,h3,h4{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.25;margin:0}
+h2{font-size:1.5rem;padding-bottom:8px;border-bottom:2px solid var(--accent);margin:0 0 20px}
+h3{font-size:1.1rem;margin-bottom:6px}
+h4{font-size:1.05rem}
+section{padding:44px 0 0}
+p{margin:0 0 12px}ul,ol{margin:0;padding-left:22px}li{margin-bottom:6px}
+.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--rule);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 18px;padding-top:10px;padding-bottom:10px}
+.top b{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.92rem}
+.top nav a{text-decoration:none}.top nav a:hover{text-decoration:underline}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:1fr 220px;gap:28px;align-items:start}
+.hero h1{font-size:clamp(2.1rem,6vw,3.6rem);font-weight:800;letter-spacing:-.02em;margin-bottom:16px}
+.lede{max-width:60ch;font-size:1.05rem}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-block;padding:8px 16px;border:1px solid var(--accent);border-radius:4px;text-decoration:none;font-weight:500;background:transparent;color:var(--accent);font:inherit;font-weight:500;cursor:pointer}
+.btn,.btn.p{background:var(--accent);color:var(--on-accent);border-radius:6px}
+.rev .btn{background:transparent;color:var(--accent)}
+.id{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:18px;text-align:center}
+.mono{width:72px;height:72px;border-radius:50%;background:var(--chip);color:var(--ink);display:grid;place-items:center;font:700 1.4rem "Bricolage Grotesque","DM Sans",system-ui,sans-serif;margin:0 auto 10px}
+.id h2{border:0;padding:0;margin:0 0 2px;font-size:1.1rem}.id p{margin:0;color:var(--muted);font-size:.95rem}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px}
+.stat b{display:block;font:800 2.2rem "Bricolage Grotesque","DM Sans",system-ui,sans-serif;color:var(--accent)}
+.stat span{font-size:.9rem;color:var(--muted)}
+.stat:first-child{background:var(--chip);border-color:var(--chip)}
+@media(max-width:700px){.glance{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;margin-bottom:12px}
+.meta{font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.chip{background:var(--chip);border-radius:3px;padding:1px 8px;margin-left:6px}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600;color:var(--accent)}
+details>*:not(summary){margin-top:8px}
+.tl{list-style:none;padding:0;border-left:2px solid var(--rule);margin-left:6px}
+.tl>li{position:relative;padding:0 0 22px 22px;margin:0}
+.tl>li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.tl .co{font:700 1.15rem "Bricolage Grotesque","DM Sans",system-ui,sans-serif;margin:0 0 14px 22px;position:relative}
+.when{font-size:.88rem;color:var(--muted)}
+.rev{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.out{margin-top:12px;padding:10px 12px;border-radius:4px;background:var(--chip);display:none}
+.out.on{display:block}
+.btn.sel{background:var(--accent);color:var(--on-accent)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.three{grid-template-columns:1fr}}
+.skills dl{margin:0;display:grid;grid-template-columns:210px 1fr;gap:10px 24px}
+.skills dt{font-weight:600}.skills dd{margin:0;color:var(--muted)}
+@media(max-width:700px){.skills dl{grid-template-columns:1fr;gap:0}.skills dd{margin-bottom:12px}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 36px}
+@media(max-width:700px){.cols{grid-template-columns:1fr}}
+.cols h3{margin:0 0 8px}.cols ul{margin-bottom:20px}
+.cta{margin-top:44px;padding:28px 0 40px;border-top:1px solid var(--rule)}
+.cta h2{border:0;margin-bottom:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top,.btns{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><b>Mohammed Aashiq U</b>
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#career">Career</a><a href="#reviewer">Reviewer</a><a href="#how">How I Work</a><a href="#kpis">KPIs</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></div>
+
+<div class="wrap">
+<header class="hero">
+<div>
+<h1>I find why payment tickets go wrong, and help people get them right.</h1>
+<p class="lede">Payments Team Lead with 10+ years of experience. At Accenture, I lead a team of 15, coach them on tricky tickets and build small automations that help us stay on top of pending work.</p>
+<div class="btns">
+<a class="btn p" href="mailto:aashiq9395@yahoo.in">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/mohammed-aashiq-97ba43b8" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn" href="https://github.com/MD-Aashiq-source" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div></div>
+<aside class="id"><div class="mono" aria-hidden="true">MA</div><h2>Mohammed Aashiq U</h2><p>Team Lead | Payments Operations</p><p>Bangalore, India</p></aside>
+</header>
+
+<section aria-labelledby="gl"><h2 id="gl">At a glance</h2>
+<div class="glance">
+<div class="stat"><b>15</b><span>agents in my team today, up to 22 at peak</span></div>
+<div class="stat"><b>10+</b><span>years of work experience</span></div>
+<div class="stat"><b>150–200</b><span>tickets audited a week as a Quality Analyst</span></div>
+<div class="stat"><b>2</b><span>reminders automated for my team</span></div>
+</div></section>
+
+<section id="about"><h2>About me</h2>
+<p>I started at Accenture in 2018 working tickets myself. I moved up through SME and QA, and now I lead a team that works them.</p>
+<details><summary>Read more</summary><p>Before Accenture, I worked in HR operations, processing I-9 forms and background checks for US employees. I also build small automations for my team and practise data work in Python and SQL.</p></details>
+</section>
+
+<section id="projects"><h2>Projects</h2>
+<div class="card"><div class="meta">Ticket 01<span class="chip">Work automation</span><span class="chip">Completed</span></div>
+<h3>Auto-closure reminder for pending tickets</h3><p>Warns the team before a pending ticket closes on its own.</p>
+<details><summary>Read more</summary>
+<p><b>Problem:</b> Pending tickets were closing automatically before the team had worked on them.</p>
+<p><b>What I built:</b> An automated reminder that flags tickets close to their auto-closure deadline.</p>
+<p><b>Result:</b> It helped stop tickets from closing before anyone had worked on them.</p></details></div>
+
+<div class="card"><div class="meta">Ticket 02<span class="chip">Work automation</span><span class="chip">Completed</span></div>
+<h3>Shift check-in and check-out reminders</h3><p>A daily reminder so nobody forgets to check in or out.</p>
+<details><summary>Read more</summary>
+<p><b>Problem:</b> The team has to check in and check out every day during their shift.</p>
+<p><b>What I built:</b> An automation that sends the reminder during each shift.</p>
+<p><b>Result:</b> Nobody has to send the reminders by hand.</p></details></div>
+
+<div class="card"><div class="meta">Ticket 03<span class="chip">Personal project</span><span class="chip">Completed</span></div>
+<h3>Customer segmentation and ticket routing pipeline</h3><p>A Python and SQL project that groups customers, predicts who may stop buying and routes support tickets safely.</p>
+<details><summary>Read more</summary>
+<p><b>Question:</b> How can customer data help a support team without exposing personal details?</p>
+<p><b>What I built:</b> An offline pipeline with customer groups, lapse prediction and privacy-safe ticket routing. It also has a policy Q&amp;A assistant and a simulated refund workflow.</p>
+<p><b>Result:</b> It runs offline on sample data, so no real customer details are used.</p></details></div>
+</section>
+
+<section id="career"><h2>Career path</h2>
+<div class="co">Accenture | Jul 2018 – Present</div>
+<ol class="tl">
+<li><div class="when">Feb 2023 – Present | Current</div><h4>Team Lead</h4><p>Lead 15 agents in payments operations, up to 22 at peak.</p>
+<details><summary>Read more</summary><ul>
+<li>Own the team's KPIs and run weekly and monthly performance reviews.</li>
+<li>Review high-value refund requests against approval limits and record the reason.</li>
+<li>Audit tickets handed over by the frontline risk team and find the root cause when something goes wrong.</li>
+<li>Coach agents, hold one-on-ones, and manage continuous improvement plans (CIPs) and performance improvement plans (PIPs).</li>
+<li>Plan staffing and prepare the weekly business review (WBR).</li></ul></details></li>
+<li><div class="when">Feb 2022 – Jan 2023 | Completed</div><h4>Quality Analyst</h4><p>Audited 150–200 sampled tickets a week.</p>
+<details><summary>Read more</summary><ul>
+<li>Checked each ticket against the quality scorecard and wrote down the reason for every failed answer.</li>
+<li>Worked out whether each failure came from the agent, the process, missing knowledge or a tool, so the right person could fix it.</li>
+<li>Joined calibration sessions so scoring stayed consistent between auditors.</li></ul></details></li>
+<li><div class="when">Jul 2020 – Jan 2022 | Completed</div><h4>Subject Matter Expert</h4><p>Helped agents when they got stuck on live tickets.</p>
+<details><summary>Read more</summary><ul>
+<li>Coached new joiners and briefed the team on process changes.</li>
+<li>Escalated out-of-scope tickets to the client for additional review.</li>
+<li>Ran refresher training on the gaps that showed up in error trends.</li></ul></details></li>
+<li><div class="when">Jul 2018 – Jun 2020 | Completed</div><h4>Associate (Agent)</h4><p>Worked account and transaction tickets within policy and approval limits.</p>
+<details><summary>Read more</summary><ul>
+<li>Checked the account and payment method status before taking action.</li>
+<li>Passed tickets with risk flags to the right team, with full notes.</li></ul></details></li>
+</ol>
+<div class="co">Earlier contract roles | Target Corporation</div>
+<ol class="tl">
+<li><div class="when">Feb 2017 – Jun 2018 | Completed</div><h4>HR and Payroll Operation Executive, Technosoft Global Services</h4><p>Processed I-9 forms and background checks for US employees.</p>
+<details><summary>Read more</summary><ul>
+<li>Went back to HR when an employee's documents had errors.</li>
+<li>Corrected past employee records in PeopleSoft, Kronos and SharePoint.</li>
+<li>Trained peak contractors on different work sets.</li></ul></details></li>
+<li><div class="when">Sep 2016 – Jan 2017 | Completed</div><h4>HR Executive, Synophic System</h4><p>Processed I-9 forms and background checks, and sorted scanned employee documents.</p></li>
+</ol></section>
+
+<section id="reviewer"><h2>You be the reviewer</h2>
+<p>Three made-up tickets. What would you do with each one?</p>
+<div id="rv"></div>
+<p class="meta">Made-up examples. No real customer data.</p></section>
+
+<section id="how"><h2>How I work</h2>
+<div class="three">
+<div class="card"><h3>Auditing a ticket</h3><ol><li>Read the full conversation, notes and ticket log.</li><li>Check each step against the scorecard.</li><li>Write the reason for every failed point.</li><li>Decide whether the agent, process, knowledge or tool caused it.</li><li>Share clear feedback.</li></ol></div>
+<div class="card"><h3>Coaching an agent</h3><ol><li>Find the gap through audits and weekly reviews.</li><li>Show the agent the exact ticket and what to do differently.</li><li>Start an improvement plan if the gap continues.</li><li>Review progress until the plan is closed.</li></ol></div>
+<div class="card"><h3>Escalating a ticket</h3><ol><li>Check whether the ticket is in scope.</li><li>Check the account, the payment method and any risk flags.</li><li>Write what happened, what was checked and what is needed.</li><li>Send it to the right team and tell the customer what happens next.</li></ol></div>
+</div></section>
+
+<section id="kpis"><h2>KPIs I manage</h2>
+<div class="card"><h3>Accuracy</h3><p>How well audited tickets were handled.</p><details><summary>Read more</summary><p>If it drops, I look at the failed audit points, find the cause and coach the agent on that gap.</p></details></div>
+<div class="card"><h3>SLA</h3><p>Whether customers get updates within the promised time.</p><details><summary>Read more</summary><p>If one is missed, I check the ticket log first to see whether the delay came from the agent, the routing or the process.</p></details></div>
+<div class="card"><h3>Average handling time (AHT)</h3><p>The average time spent on a ticket.</p><details><summary>Read more</summary><p>If it goes up, I check which tickets took longer and why before I speak to the agent.</p></details></div>
+<div class="card"><h3>Productivity</h3><p>How many tickets the team completes.</p><details><summary>Read more</summary><p>I review it every week and help agents who are stuck.</p></details></div>
+<div class="card"><h3>Schedule adherence</h3><p>Whether agents are working at their planned times.</p><details><summary>Read more</summary><p>I automated daily check-in and check-out reminders to support this.</p></details></div>
+<div class="card"><h3>Pending backlog</h3><p>Tickets that are still waiting to be worked.</p><details><summary>Read more</summary><p>I automated a reminder for tickets close to auto-closing, so the team can work on them in time.</p></details></div>
+</section>
+
+<section id="skills" class="skills"><h2>Skills</h2>
+<dl>
+<dt>Payments</dt><dd>Card Payments, Direct Debit, Refunds, Payment Failures, Account Limits, Billing</dd>
+<dt>Compliance</dt><dd>Policy Checks, Risk Escalation, Documentation, PII Handling, Background Checks</dd>
+<dt>Quality</dt><dd>Quality Assurance (QA), Quality Control (QC), Ticket Audits, Root Cause Analysis (RCA), Calibration</dd>
+<dt>Leadership</dt><dd>Performance Management, Coaching, Staffing, Capacity Planning, Stakeholder Management</dd>
+<dt>Reporting and data</dt><dd>Excel, Google Sheets, Power BI, Tableau, Looker Studio, Python, pandas, NumPy, SQL, MySQL</dd>
+<dt>Automation and apps</dt><dd>Workflow Automation, Microsoft Power Apps, Google AppSheet</dd>
+<dt>Work systems</dt><dd>Ticketing Tools, PeopleSoft, Kronos, SharePoint</dd>
+</dl>
+<div class="cols" style="margin-top:32px">
+<div><h3>Awards</h3><ul>
+<li>Team Achievement Award from the client | Accenture | 2022</li>
+<li>Award for a 100% quality score | Accenture | 2022</li>
+<li>Star of the Business | Accenture | Q2 2021</li>
+<li>Platinum badge, top talent program | Accenture | FY21</li>
+<li>Commitment to Quality | Technosoft | Q2 2018</li></ul></div>
+<div><h3>Certifications</h3><ul>
+<li>Google Cybersecurity Professional Certificate | Google (Coursera) | 2026</li>
+<li>Certification in Artificial Intelligence &amp; Machine Learning | Masai | 2026</li>
+<li>Upskilling with Data Science using Python, certificate of participation | Scaler | 2026</li>
+<li>MPHRTC | CSC | 2010</li></ul>
+<h3>Education</h3><p>Bachelor of Engineering (B.E.), Electronics and Communication Engineering | Dhaanish Ahmed College of Engineering, Anna University | 2012 – 2016</p></div>
+</div></section>
+
+<section id="contact" class="cta"><h2>Need someone who knows why tickets go wrong? Let’s talk.</h2>
+<div class="btns">
+<a class="btn p" href="mailto:aashiq9395@yahoo.in">Email</a>
+<a class="btn" href="https://www.linkedin.com/in/mohammed-aashiq-97ba43b8" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<button class="btn" id="cp" type="button">Copy email</button>
+</div><p id="cpm" class="meta" role="status" style="margin-top:10px"></p></section>
+</div>
+
+<script>
+(function(){
+var T=[
+{q:"A payment failed because the customer’s card has expired.",a:"Solve it",r:"The cause is clear and there is no warning sign. I ask the customer to add a valid card and pay again."},
+{q:"A customer paid with one card and wants the refund sent to a different card.",a:"Check more",r:"A refund should normally go back to the card that was used to pay. I check the account first, and if something doesn’t add up, I pass it to the risk team."},
+{q:"A new account adds five cards in one day, and the customer doesn’t recognise some of the charges.",a:"Escalate it",r:"Both are warning signs. I write down what I found and send it to the risk team."}];
+var O=["Solve it","Check more","Escalate it"],h="";
+T.forEach(function(t,i){h+='<div class="card" data-i="'+i+'"><div class="meta">Example '+(i+1)+'</div><p>'+t.q+'</p><div class="rev">'+O.map(function(o){return '<button type="button" class="btn" data-o="'+o+'">'+o+'</button>'}).join("")+'</div><div class="out" role="status"></div></div>'});
+var rv=document.getElementById("rv");rv.innerHTML=h;
+rv.addEventListener("click",function(e){var b=e.target.closest("button[data-o]");if(!b)return;
+var c=b.closest(".card"),t=T[+c.dataset.i];
+c.querySelectorAll("button").forEach(function(x){x.classList.remove("sel")});b.classList.add("sel");
+var o=c.querySelector(".out");o.classList.add("on");
+o.innerHTML=(b.dataset.o===t.a?"That matches my answer. ":"You chose "+b.dataset.o+". ")+"<b>My answer:</b> "+t.a+". <b>My reason:</b> "+t.r});
+document.getElementById("cp").addEventListener("click",function(){var m=document.getElementById("cpm"),em="aashiq9395@yahoo.in";
+try{navigator.clipboard.writeText(em).then(function(){m.textContent="Email copied."},function(){m.textContent="Copy failed. The address is "+em+"."})}catch(x){m.textContent="Copy failed. The address is "+em+"."}});
+})();
+</script>
+</body>
+</html>
