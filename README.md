@@ -33,4 +33,12 @@ No frameworks, build step or images are needed.
 
 ## Notes
 
-- The tickets in "You be the reviewer" are
+- The tickets in "You be the reviewer" are made-up examples. No real customer data is used anywhere on the site.
+- The customer segmentation project runs offline on sample data.
+
+## Contact
+
+- Email: aashiq9395@yahoo.in
+- LinkedIn: https://www.linkedin.com/in/mohammed-aashiq-97ba43b8
+- GitHub: https://github.com/MD-Aashiq-source
+- Location: Bangalore, India
